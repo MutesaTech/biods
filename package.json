@@ -1,0 +1,25 @@
+{
+  "name": "lowibru",
+  "version": "1.0.0",
+  "description": "lowibru backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon ./api/index.js",
+    "start": "node ./api/index.js",
+    "build": "npm install && npm install --prefix client && npm  run build --prefix client"
+  },
+  "author": "biooids",
+  "license": "ISC",
+  "dependencies": {
+    "argon2": "^0.41.1",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mailgun.js": "^10.2.3",
+    "mongoose": "^8.5.1",
+    "nodemon": "^3.1.4"
+  }
+}
